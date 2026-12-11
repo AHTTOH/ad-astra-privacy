@@ -19,15 +19,16 @@
 <body>
 <main>
   <h1>아드 아스트라 개인정보처리방침</h1>
-  <p class="muted">시행일: 2026년 12월 10일 · 운영: 안똔스튜디오 · <a href="#en">English</a></p>
+  <p class="muted">시행일: 2026년 12월 12일 · 운영: 안똔스튜디오 · <a href="#en">English</a></p>
 
   <h2>1. 개요</h2>
-  <p>아드 아스트라(이하 "게임")는 회원 가입과 로그인이 없습니다. 이름, 전화번호, 주소, 이메일을 받지 않습니다. 게임을 처음 켤 때 게임 서버(Supabase, 서울 리전, 운영 주체 Supabase Inc.)에 기기마다 익명 사용자 ID 를 하나 만듭니다. 이 ID 로 게임 진행 데이터의 백업(클라우드 저장), 별(게임 재화) 잔액과 거래 기록, 구매 확인, 광고 보상 확인, 게임 이용 기록을 처리합니다. 게임에는 Google AdMob 광고가 있습니다. 광고 제공을 위해 Google 이 아래 표의 정보를 처리합니다.</p>
+  <p>아드 아스트라(이하 "게임")는 회원 가입이 없고, 로그인은 선택입니다. 설정 &gt; 계정 연결에서 Google 또는 Apple 계정을 연결할 때만 그 계정의 고유 ID 와 이메일 주소를 받습니다. 그 밖에 이름, 전화번호, 주소를 받지 않습니다. 게임을 처음 켤 때 게임 서버(Supabase, 서울 리전, 운영 주체 Supabase Inc.)에 기기마다 익명 사용자 ID 를 하나 만듭니다. 이 ID 로 게임 진행 데이터의 백업(클라우드 저장), 별(게임 재화) 잔액과 거래 기록, 구매 확인, 광고 보상 확인, 게임 이용 기록을 처리합니다. 게임에는 Google AdMob 광고가 있습니다. 광고 제공을 위해 Google 이 아래 표의 정보를 처리합니다.</p>
 
   <h2>2. 처리하는 정보와 목적</h2>
   <table>
     <tr><th>항목</th><th>정보</th><th>목적</th><th>처리자</th></tr>
     <tr><td>게임 저장</td><td>익명 사용자 ID, 진행 데이터(함장, 함대, 연구, 설정), 저장 번호, 앱 버전, 저장 시각</td><td>이어서 하기, 앱을 다시 설치했을 때 복원, 진행 데이터 조작 방지</td><td>이용자의 기기, Supabase(서울 리전, 운영 주체 Supabase Inc.)</td></tr>
+    <tr><td>계정 연결(선택)</td><td>Google 또는 Apple 계정의 고유 ID, 이메일 주소(Apple 에서 이메일 가리기를 고르면 Apple 의 중계 주소), Google 계정의 이름과 프로필 사진 주소, 연결 시각</td><td>앱을 다시 설치하거나 기기를 바꿨을 때 같은 진행 불러오기</td><td>Google LLC 또는 Apple Inc.(계정 확인), Supabase(서울 리전, 운영 주체 Supabase Inc.)</td></tr>
     <tr><td>별 지갑</td><td>익명 사용자 ID, 별 잔액, 별을 얻고 쓴 기록(사유, 수량, 시각), 월정액 기간</td><td>유료·무료 재화의 위조 방지, 중복 지급 방지, 환불 처리</td><td>Supabase(서울 리전, 운영 주체 Supabase Inc.)</td></tr>
     <tr><td>이용 기록</td><td>익명 사용자 ID, 접속 단위 ID, 앱 버전, 스토어, 기기 종류(Android·iOS), 게임 안 행동 기록(접속과 종료, 튜토리얼 단계, 전투와 항해 결과, 연 화면, 상점 열기와 구매 시도 결과, 광고 요청과 시청 결과, 영입·연구 같은 진행 사건)과 그 시각</td><td>게임 균형 조정, 오류와 이탈 지점 파악, 서비스 개선</td><td>Supabase(서울 리전, 운영 주체 Supabase Inc.)</td></tr>
     <tr><td>광고 보상 확인</td><td>익명 사용자 ID, 광고 단위, 보상 종류와 수량, 거래 ID, 시각(Google 이 서버로 보내 주는 보상 확인)</td><td>광고 보상 위조 방지</td><td>Supabase(서울 리전, 운영 주체 Supabase Inc.), Google LLC(AdMob)</td></tr>
@@ -40,29 +41,34 @@
   <p>게임 저장, 별 지갑, 이용 기록, 광고 보상 확인 기록은 익명 사용자 ID 가 있는 동안 보관하고, 설정 &gt; 저장 초기화로 ID 를 지우면 운영 데이터베이스에서 함께 지웁니다. 결제 기록은 각 스토어가 자신의 방침에 따라 보관합니다. 구매 확인 서버의 구매 기록은 결제 위조 방지와 환불 처리를 위해 보관하며, 전자상거래 등에서의 소비자보호에 관한 법률에 따른 대금 결제 및 재화 공급 기록 5년을 지킵니다. 설정 &gt; 저장 초기화를 하면 익명 사용자 ID 를 서버에서 지우고 그 ID 에 묶인 게임 저장, 별 지갑과 거래 기록, 이용 기록, 광고 보상 확인 기록, 영수증과 결제 토큰을 지웁니다. 주문 기록(거래 번호, 상품, 스토어, 시각, 검증 결과)은 누구 것인지 알 수 없는 상태로 남습니다.</p>
 
   <h2>4. 이용자의 권리</h2>
-  <p>게임의 설정 &gt; 저장 초기화를 누르면 게임 서버에서 이용자의 익명 사용자 ID 를 지우고, 그 ID 에 묶인 위 정보를 함께 지우는 방식으로 삭제 요청을 처리합니다. 그 밖에 보관 중인 정보의 열람과 삭제는 아래 메일로 요청할 수 있습니다. 결제 내역의 환불은 앱을 받은 스토어에도 요청할 수 있습니다.</p>
+  <p>게임의 설정 &gt; 저장 초기화를 누르면 게임 서버에서 이용자의 익명 사용자 ID 를 지우고, 그 ID 에 묶인 위 정보를 함께 지우는 방식으로 삭제 요청을 처리합니다. 연결한 Google 또는 Apple 계정 정보도 함께 지우고, Apple 계정을 연결했다면 Apple 에 로그인 연결 해제를 요청합니다. 그 밖에 보관 중인 정보의 열람과 삭제는 아래 메일로 요청할 수 있습니다. 결제 내역의 환불은 앱을 받은 스토어에도 요청할 수 있습니다.</p>
 
   <h2>5. 아동</h2>
   <p>운영자는 아동의 개인정보를 따로 수집하지 않습니다.</p>
 
-  <h2>6. 문의처</h2>
+  <h2>6. 국외 이전</h2>
+  <p>광고와 계정 연결을 위해 Google LLC(미국)로, Apple 계정을 연결하면 Apple Inc.(미국)로 위 2항의 해당 정보가 전송됩니다. 전송은 앱을 쓰는 동안 네트워크로 이루어지며, 보관 기간은 각 회사의 방침을 따릅니다. 이전을 원하지 않으면 계정 연결을 하지 않고 광고를 보지 않으면 됩니다.</p>
+
+  <h2>7. 문의처</h2>
   <p>개인정보 보호 담당: 안똔스튜디오 · 메일: ai.antton.ai@gmail.com</p>
 
-  <h2>7. 변경</h2>
+  <h2>8. 변경</h2>
   <p>이 방침이 바뀌면 시행 7일 전에 이 페이지와 게임 안 공지로 알립니다.</p>
 
   <h1 id="en" style="margin-top:48px">Ad Astra Privacy Policy</h1>
-  <p class="muted">Effective: December 10, 2026 · Operator: Antton Studio</p>
+  <p class="muted">Effective: December 12, 2026 · Operator: Antton Studio</p>
   <h2>Overview</h2>
-  <p>Ad Astra has no sign-up or login and does not ask for your name, phone number, address or email. On first launch the app creates one anonymous user ID per device on our game server (Supabase, Seoul region, operated by Supabase Inc.). With that ID the server keeps a cloud backup of your game progress (progress data, save number, app version, time) so it can be restored after reinstalling and cannot be tampered with; your star balance and a ledger of stars earned and spent (reason, amount, time) and subscription period, to prevent forged currency and duplicate grants and to handle refunds; gameplay records (session ID, app version, store, platform, and in-game events such as session start and end, tutorial steps, battle and voyage results, screens opened, shop visits and purchase attempts, ad requests and results, recruiting and research, with their times) to balance the game and find errors; and ad reward confirmations that Google sends to the server (ad unit, reward, transaction ID, time) to prevent forged rewards. The game shows ads through Google AdMob. To serve ads, Google processes your advertising ID, device and app information, approximate location from your IP address, and ad views and clicks, to show ads, grant ad rewards, measure ads and prevent fraud. You can choose personalized ads in the consent prompt and, where required, under "Ad privacy options" in Settings. On iOS, if you decline the App Tracking Transparency prompt, the advertising ID is not shared. How Google uses this data: https://policies.google.com/technologies/partner-sites.</p>
+  <p>Ad Astra has no sign-up, and login is optional. Only when you link a Google or Apple account in Settings &gt; Link Account do we receive that account's unique ID and email address (Apple's relay address if you choose to hide your email), plus the Google account's name and profile picture address, to load the same progress after reinstalling or on another device. We do not ask for your name, phone number or address otherwise. On first launch the app creates one anonymous user ID per device on our game server (Supabase, Seoul region, operated by Supabase Inc.). With that ID the server keeps a cloud backup of your game progress (progress data, save number, app version, time) so it can be restored after reinstalling and cannot be tampered with; your star balance and a ledger of stars earned and spent (reason, amount, time) and subscription period, to prevent forged currency and duplicate grants and to handle refunds; gameplay records (session ID, app version, store, platform, and in-game events such as session start and end, tutorial steps, battle and voyage results, screens opened, shop visits and purchase attempts, ad requests and results, recruiting and research, with their times) to balance the game and find errors; and ad reward confirmations that Google sends to the server (ad unit, reward, transaction ID, time) to prevent forged rewards. The game shows ads through Google AdMob. To serve ads, Google processes your advertising ID, device and app information, approximate location from your IP address, and ad views and clicks, to show ads, grant ad rewards, measure ads and prevent fraud. You can choose personalized ads in the consent prompt and, where required, under "Ad privacy options" in Settings. On iOS, if you decline the App Tracking Transparency prompt, the advertising ID is not shared. How Google uses this data: https://policies.google.com/technologies/partner-sites.</p>
   <h2>Purchases</h2>
   <p>Optional purchases are processed by the store you downloaded the game from (ONE store Co., Ltd., Google LLC or Apple Inc.), and we never receive payment details. To prevent payment fraud, deliver and restore purchases, stop duplicate grants and handle refunds, the purchase verification server stores the transaction ID, the anonymous user ID, the store (Google Play, ONE store, App Store), the product ID, the product kind, the payment token, the receipt, the verification result and the time it was saved. We do not receive your name, contact details or payment method.</p>
   <h2>Retention</h2>
   <p>Cloud saves, the star wallet and ledger, gameplay records and ad reward confirmations are kept while the anonymous user ID exists and are deleted from the production database when you delete the ID in Settings &gt; Reset save. Payment records are kept by each store under its own policy. The purchase verification server keeps purchase records to prevent payment fraud and to handle refunds, and observes the five-year retention of payment and supply records under the Act on Consumer Protection in Electronic Commerce. In Settings &gt; Reset save, we delete the anonymous user ID from the server together with the cloud save, star wallet and ledger, gameplay records, ad reward confirmations, receipts and payment tokens tied to that ID. The order record (transaction ID, product, store, time, verification result) stays in a form that cannot be linked to anyone.</p>
   <h2>Your rights</h2>
-  <p>In Settings &gt; Reset save, we delete your anonymous user ID on the game server and all the information above tied to it, which handles a deletion request. For any other access to or deletion of stored information, contact us by email below. Ask the store you bought from for refunds.</p>
+  <p>In Settings &gt; Reset save, we delete your anonymous user ID on the game server and all the information above tied to it, which handles a deletion request. Any linked Google or Apple account information is deleted with it, and if you linked an Apple account we ask Apple to revoke the sign-in. For any other access to or deletion of stored information, contact us by email below. Ask the store you bought from for refunds.</p>
   <h2>Children</h2>
   <p>We do not separately collect personal information from children.</p>
+  <h2>Processors and overseas transfer</h2>
+  <p>Supabase Inc. (game server, Seoul region), Google LLC (AdMob, Google account linking, United States), Apple Inc. (Apple account linking, United States) and the store you downloaded the game from (payments). Ad and account linking data is sent to Google and Apple over the network while you use the app and is kept under their policies. If you do not want this, do not link an account and do not watch ads.</p>
   <h2>Contact</h2>
   <p>ai.antton.ai@gmail.com</p>
 </main>
